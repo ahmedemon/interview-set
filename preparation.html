@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sako Landmark — Last-Minute Interview Rescue Guide</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+:root{--bg:#f5f7fb;--panel:#fff;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--accent:#2563eb}
+.dark{--bg:#0b1220;--panel:#111c2e;--ink:#e5edf8;--muted:#9aabc2;--line:#26364d;--accent:#60a5fa}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px}
+.muted{color:var(--muted)}.line{border-color:var(--line)}
+.btn{border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-size:.88rem}
+.btn.primary{background:var(--accent);color:white;border-color:var(--accent)}
+.answer{display:none}.answer.open{display:block}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0b1220;color:#dbeafe;padding:14px;border-radius:12px;font-size:.84rem;line-height:1.55}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.tag{font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:3px 8px;color:var(--muted)}
+.qcard{scroll-margin-top:100px}
+a{color:var(--accent)}
+@media print{.no-print,header,.sidebar{display:none!important}body{background:white;color:#111}.panel{break-inside:avoid;border:1px solid #ddd}.answer{display:block!important}main{max-width:100%!important}.muted{color:#444}}
+</style>
+</head>
+<body>
+<header class="sticky top-0 z-30 border-b line" style="background:var(--panel)">
+ <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+  <div><div class="font-bold tracking-tight">SAKO LANDMARK <span class="muted font-normal">/ Interview Sprint</span></div><div class="text-xs muted">Physical interview • 13 December • Savar, Dhaka</div></div>
+  <div class="flex gap-2 no-print"><button class="btn" onclick="document.documentElement.classList.toggle('dark')">Light / dark</button><button class="btn" onclick="window.print()">Print / PDF</button></div>
+ </div>
+</header>
+<div class="max-w-7xl mx-auto px-4 py-6 grid lg:grid-cols-[245px_minmax(0,1fr)] gap-6">
+<aside class="sidebar no-print lg:sticky lg:top-24 self-start panel p-4">
+ <div class="font-semibold mb-3">Jump to section</div>
+ <nav class="text-sm grid gap-2">
+  <a href="#start">Start here</a><a href="#intro">Your introduction</a><a href="#core">Technical crash course</a><a href="#laravel">Laravel examples</a><a href="#sql">MySQL practice</a><a href="#business">Business / real-estate scenarios</a><a href="#questions">30 interview questions</a><a href="#mock">Mock interview script</a><a href="#last">Final checklist</a>
+ </nav>
+ <hr class="my-4 line">
+ <div class="text-xs muted mb-2">Your progress</div><div class="h-2 rounded-full overflow-hidden" style="background:var(--line)"><div id="progress" class="h-full" style="width:0;background:var(--accent)"></div></div><div id="progressText" class="text-xs muted mt-2">0 sections reviewed</div>
+</aside>
+<main class="min-w-0 space-y-6">
+<section id="start" class="panel p-6 md:p-8">
+ <div class="flex flex-wrap gap-2 mb-3"><span class="tag">Emergency preparation</span><span class="tag">Practical examples</span><span class="tag">Laravel + MySQL focus</span></div>
+ <h1 class="text-3xl md:text-4xl font-bold tracking-tight mb-3">You do not need a five-day plan.<br><span style="color:var(--accent)">You need a focused interview sprint.</span></h1>
+ <p class="muted leading-7 max-w-3xl">Your interview is on <b>13 December</b>, so this guide is designed for rapid preparation. It prioritizes what the job description is most likely to test: PHP/Laravel, SQL, APIs, debugging, security, business workflow analysis, and clear communication. Read the short explanations, practise saying the sample answers aloud, and understand the code rather than memorizing it.</p>
+ <div class="grid sm:grid-cols-3 gap-3 mt-6">
+  <div class="rounded-xl p-4" style="background:var(--bg)"><div class="text-2xl font-bold">45 min</div><div class="text-sm muted">Core technical revision</div></div>
+  <div class="rounded-xl p-4" style="background:var(--bg)"><div class="text-2xl font-bold">30 min</div><div class="text-sm muted">Questions + spoken answers</div></div>
+  <div class="rounded-xl p-4" style="background:var(--bg)"><div class="text-2xl font-bold">15 min</div><div class="text-sm muted">Company / travel checklist</div></div>
+ </div>
+ <div class="mt-5 rounded-xl border p-4 line"><b>Important:</b> Do not claim you have built a real-estate platform if you have not. Explain that your ERP, inventory, e-commerce and business-system experience gives you transferable skills, and describe how you would learn their actual workflow.</div>
+ <button class="btn primary mt-5 mark">Mark this section reviewed</button>
+</section>
+
+<section id="intro" class="panel p-6 space-y-4">
+ <h2 class="text-2xl font-bold">1. Your 60-second introduction</h2>
+ <p class="muted">Keep it confident, specific and relevant. Do not recite your entire CV.</p>
+ <div class="rounded-xl p-4" style="background:var(--bg)">
+  <div class="font-semibold mb-2">Suggested answer — adapt it to your real experience</div>
+  <p class="leading-7">“I’m a full-stack software engineer with over four years of experience developing web applications and business software. My main experience is with PHP and Laravel, MySQL, JavaScript and modern frontend technologies. I’ve worked on e-commerce, inventory management, ERP-style systems, API integrations and administrative applications. My work has involved understanding business requirements, designing database structures, implementing features, handling user permissions, troubleshooting issues and supporting deployment. I enjoy turning manual business processes into reliable software. I’m interested in this role because it combines software development with practical business operations, and I believe my experience building management systems can help me contribute while learning your specific business workflows.”</p>
+ </div>
+ <h3 class="font-semibold">If they ask: “Why should we hire you?”</h3>
+ <p class="leading-7">“Because I can contribute across the application lifecycle. I can discuss requirements with users, design database-backed features, build APIs and interfaces, troubleshoot existing applications and document the solution. I also understand that internal software must be reliable and easy for different departments to use—not just technically functional.”</p>
+ <h3 class="font-semibold">If you do not know an answer</h3>
+ <p class="leading-7">“I haven’t implemented that exact case yet, so I don’t want to give you an inaccurate answer. My understanding is ____. I would verify the requirement, check the existing implementation and documentation, then test a safe solution before deploying it.”</p>
+ <button class="btn mark">Mark this section reviewed</button>
+</section>
+
+<section id="core" class="panel p-6 space-y-5">
+ <h2 class="text-2xl font-bold">2. Technical crash course — know these clearly</h2>
+ <div class="space-y-4">
+  <article><h3 class="font-semibold">HTTP request lifecycle</h3><p class="muted leading-6">A browser/client sends an HTTP request → web server routes it to the application → middleware checks concerns such as authentication → route/controller handles it → model/service interacts with the database → response is returned as HTML or JSON.</p><pre>Client → Route → Middleware → Controller → Service/Model → Database
+                                                   ↓
+                                             JSON / HTML response</pre><p><b>Interview example:</b> For a protected payment-history API, authentication middleware verifies the user, authorization checks whether they can view that customer, the controller calls the service, and the API returns a JSON response.</p></article>
+  <hr class="line">
+  <article><h3 class="font-semibold">Authentication vs authorization</h3><p class="leading-6"><b>Authentication:</b> Who are you? Example: logging in with email and password.<br><b>Authorization:</b> What are you allowed to do? Example: an accountant can record payments but cannot manage user roles.</p></article>
+  <hr class="line">
+  <article><h3 class="font-semibold">REST API basics</h3><div class="overflow-x-auto"><table class="w-full text-sm text-left"><thead><tr class="border-b line"><th class="py-2">Method</th><th>Typical use</th><th>Example</th></tr></thead><tbody>
+   <tr class="border-b line"><td class="py-2">GET</td><td>Read data</td><td>/api/projects</td></tr><tr class="border-b line"><td class="py-2">POST</td><td>Create</td><td>/api/bookings</td></tr><tr class="border-b line"><td class="py-2">PUT/PATCH</td><td>Update</td><td>/api/bookings/15</td></tr><tr><td class="py-2">DELETE</td><td>Delete</td><td>/api/bookings/15</td></tr></tbody></table></div><p class="mt-2"><b>Common status codes:</b> 200 OK, 201 Created, 204 No Content, 400 Bad Request, 401 Unauthenticated, 403 Forbidden, 404 Not Found, 422 Validation Error, 500 Server Error.</p></article>
+  <hr class="line">
+  <article><h3 class="font-semibold">SDLC in one answer</h3><p class="leading-6">Requirement gathering → analysis → design → development → testing → deployment → monitoring and maintenance. For a business application, I would also collect user feedback after release and document changes.</p></article>
+  <hr class="line">
+  <article><h3 class="font-semibold">Secure development essentials</h3><ul class="list-disc pl-5 leading-7"><li>Validate input on the server; never trust browser-side validation alone.</li><li>Use Laravel validation and parameterized queries / Eloquent to reduce SQL injection risk.</li><li>Hash passwords; never store plain-text passwords.</li><li>Use CSRF protection for session-based web forms and secure token handling for APIs.</li><li>Enforce authorization on the server for every sensitive operation.</li><li>Keep secrets in environment configuration, not source control.</li><li>Use HTTPS, least-privilege database accounts, backups and audit logs.</li><li>Do not expose stack traces or sensitive data in production errors.</li></ul></article>
+  <hr class="line">
+  <article><h3 class="font-semibold">How to troubleshoot a production issue</h3><ol class="list-decimal pl-5 leading-7"><li>Confirm impact, affected users and when it started.</li><li>Reproduce safely and check recent deployments/configuration changes.</li><li>Inspect application logs, server logs, database health and failed jobs.</li><li>Identify root cause; do not randomly change production data.</li><li>Apply a minimal fix, test it, deploy carefully and verify.</li><li>Document the incident and add prevention (test, alert, validation or monitoring).</li></ol></article>
+ </div>
+ <button class="btn mark">Mark this section reviewed</button>
+</section>
+
+<section id="laravel" class="panel p-6 space-y-5">
+ <h2 class="text-2xl font-bold">3. Laravel — practical examples you can explain</h2>
+ <article><h3 class="font-semibold">Validation in a controller</h3><pre>$validated = $request->validate([
+    'customer_id' => ['required', 'integer', 'exists:customers,id'],
+    'amount'      => ['required', 'numeric', 'min:0.01'],
+    'paid_at'     => ['required', 'date'],
+]);
+
+$payment = Payment::create($validated);</pre><p class="muted">Explain: the server validates required fields, checks the customer exists, ensures the amount is positive, then creates the record. In a larger project, use a Form Request class to keep the controller clean.</p></article>
+ <article><h3 class="font-semibold">Eloquent relationships</h3><pre>// Customer.php
+public function bookings()
+{
+    return $this->hasMany(Booking::class);
+}
+
+// Booking.php
+public function customer()
+{
+    return $this->belongsTo(Customer::class);
+}
+
+// Usage
+$customer = Customer::with('bookings')->findOrFail($id);</pre><p class="muted">A customer has many bookings; each booking belongs to one customer. Eager loading retrieves related data efficiently.</p></article>
+ <article><h3 class="font-semibold">Preventing the N+1 query problem</h3><pre>// Risk: one query for customers + one query per customer
+$customers = Customer::all();
+foreach ($customers as $customer) {
+    echo $customer->bookings->count();
+}
+
+// Better: eager load the relationship
+$customers = Customer::with('bookings')->get();</pre><p><b>Say:</b> “N+1 happens when the application executes an additional query for each row while loading relationships. I use eager loading, select only needed columns, pagination and query inspection to reduce it.”</p></article>
+ <article><h3 class="font-semibold">Database transaction for a payment</h3><pre>DB::transaction(function () use ($booking, $amount) {
+    $payment = Payment::create([
+        'booking_id' => $booking->id,
+        'amount' => $amount,
+        'status' => 'confirmed',
+    ]);
+
+    $booking->increment('paid_amount', $amount);
+
+    // Create corresponding ledger entry here.
+});</pre><p class="muted">If one database operation fails, the transaction rolls back. For money-related workflows, validate the amount, lock the relevant record when concurrent updates are possible, and prevent duplicate payment submissions with an idempotency key or unique transaction reference.</p></article>
+ <article><h3 class="font-semibold">Middleware, service, queue — plain explanation</h3><ul class="list-disc pl-5 leading-7"><li><b>Middleware:</b> filters requests, such as authentication, role checks or request throttling.</li><li><b>Service class:</b> holds reusable business logic, such as calculating an installment schedule.</li><li><b>Queue:</b> runs slow work asynchronously, such as sending emails, generating large reports or processing imports.</li><li><b>Event/listener:</b> reacts to something that happened, such as sending a receipt after a payment is confirmed.</li></ul></article>
+ <article><h3 class="font-semibold">Role-based access control example</h3><p class="leading-6">A role groups permissions. For example, Sales can create leads and bookings; Accounts can record payments and view ledgers; HR can manage employee records; Admin can manage users and configuration. Check permission server-side using Policies/Gates or a permission package. Hiding a button in the frontend is not security.</p></article>
+ <button class="btn mark">Mark this section reviewed</button>
+</section>
+
+<section id="sql" class="panel p-6 space-y-5">
+ <h2 class="text-2xl font-bold">4. MySQL — revise with real queries</h2>
+ <p class="muted">These are typical business-system questions. Read the query and be ready to explain each clause.</p>
+ <article><h3 class="font-semibold">A. INNER JOIN — show bookings with customer names</h3><pre>SELECT
+    b.id,
+    c.name AS customer_name,
+    b.booking_date,
+    b.status
+FROM bookings AS b
+INNER JOIN customers AS c ON c.id = b.customer_id
+ORDER BY b.booking_date DESC;</pre><p class="muted">INNER JOIN returns rows with matching records in both tables.</p></article>
+ <article><h3 class="font-semibold">B. LEFT JOIN — include customers with no bookings</h3><pre>SELECT c.id, c.name, COUNT(b.id) AS booking_count
+FROM customers AS c
+LEFT JOIN bookings AS b ON b.customer_id = c.id
+GROUP BY c.id, c.name;</pre><p class="muted">LEFT JOIN keeps every customer from the left table, even when no booking exists.</p></article>
+ <article><h3 class="font-semibold">C. Outstanding installment balance</h3><pre>SELECT
+    i.id AS installment_id,
+    c.name AS customer_name,
+    i.due_date,
+    i.amount,
+    COALESCE(SUM(p.amount), 0) AS paid_amount,
+    i.amount - COALESCE(SUM(p.amount), 0) AS outstanding
+FROM installments i
+JOIN bookings b ON b.id = i.booking_id
+JOIN customers c ON c.id = b.customer_id
+LEFT JOIN payments p
+       ON p.installment_id = i.id
+      AND p.status = 'confirmed'
+GROUP BY i.id, c.name, i.due_date, i.amount
+HAVING outstanding > 0
+ORDER BY i.due_date;</pre><p class="muted">Assumption: payments are linked to installments and confirmed payments reduce the balance. Real schema and rules must be confirmed before implementing.</p></article>
+ <article><h3 class="font-semibold">D. Find duplicate email addresses</h3><pre>SELECT email, COUNT(*) AS total
+FROM users
+GROUP BY email
+HAVING COUNT(*) > 1;</pre></article>
+ <article><h3 class="font-semibold">E. Indexes and performance</h3><pre>CREATE INDEX idx_bookings_customer_id
+ON bookings(customer_id);
+
+-- Inspect query plan
+EXPLAIN
+SELECT * FROM bookings
+WHERE customer_id = 25
+ORDER BY booking_date DESC;</pre><p class="leading-6">An index helps MySQL find rows faster for commonly filtered/joined columns, but indexes consume storage and slow writes slightly. Use EXPLAIN to inspect the query plan. Index foreign keys and frequent search columns based on real query patterns—not every column blindly.</p></article>
+ <div class="rounded-xl p-4" style="background:var(--bg)"><b>Key database concepts to define:</b><ul class="list-disc pl-5 mt-2 leading-7"><li><b>Primary key:</b> uniquely identifies a row.</li><li><b>Foreign key:</b> enforces a relationship to another table.</li><li><b>Normalization:</b> organizes data to reduce duplication and update anomalies.</li><li><b>ACID:</b> Atomicity, Consistency, Isolation, Durability.</li><li><b>Transaction:</b> a group of operations that succeed or roll back together.</li><li><b>Deadlock:</b> transactions wait on each other's locks; handle/retry safely and keep transactions short.</li></ul></div>
+ <button class="btn mark">Mark this section reviewed</button>
+</section>
+
+<section id="business" class="panel p-6 space-y-5">
+ <h2 class="text-2xl font-bold">5. Business scenarios — think like an internal software developer</h2>
+ <p class="muted">The company’s exact systems are not confirmed. These are examples of common workflows in property / real-estate and other business operations. Ask how their process actually works before suggesting a design.</p>
+ <article><h3 class="font-semibold">Scenario 1: A property/unit booking workflow</h3><pre>Lead → Customer verification → Unit availability check
+     → Booking request → Approval → Agreement
+     → Installment schedule → Payment receipts → Handover</pre><p><b>Possible tables:</b> customers, projects, buildings, units, bookings, booking_status_history, installments, payments, users, roles, permissions, documents, audit_logs.</p><p class="muted">A unit should not be booked twice. Enforce the business rule in the database and application, not only in the UI. Use a transaction and appropriate row locking / unique constraints based on the actual booking model.</p></article>
+ <article><h3 class="font-semibold">Scenario 2: Two salespeople try to book the same unit</h3><p class="leading-6"><b>Answer:</b> “I would check availability on the server at the moment of confirmation, not rely on a page loaded earlier. I’d use a transaction, lock the unit or relevant availability record, verify it is still available, create the booking and update status atomically. I’d also add a database-level constraint where the data model allows it. If another request already booked it, return a clear conflict response.”</p></article>
+ <article><h3 class="font-semibold">Scenario 3: A payment appears twice</h3><p class="leading-6"><b>Answer:</b> “I’d trace the payment reference in gateway logs and the database. To prevent repeats, I’d use a unique gateway transaction ID or idempotency key, verify callback signatures, process callbacks transactionally and make the callback handler safe to receive more than once. I would reconcile records before changing balances manually.”</p></article>
+ <article><h3 class="font-semibold">Scenario 4: Management wants a report</h3><p class="leading-6"><b>Answer:</b> “First I’d clarify the decision the report should support, definitions of each metric, filters, date range, access restrictions and expected output. Then I’d confirm the data source, write and test the query, compare totals with trusted records, add pagination/export if needed, and document the report logic.”</p></article>
+ <article><h3 class="font-semibold">Scenario 5: A department asks for a new feature</h3><p class="leading-6"><b>Answer:</b> “I’d speak with the users who perform the process, map the current steps and pain points, identify approvals and exceptions, then write acceptance criteria. I’d propose the smallest reliable solution, review it with stakeholders, implement and test it, train users if necessary, and collect feedback after release.”</p></article>
+ <article><h3 class="font-semibold">Scenario 6: An employee can see another department’s data</h3><p class="leading-6"><b>Answer:</b> “I’d treat it as a security incident. I’d reproduce with a test account, identify the endpoint and missing authorization check, restrict access immediately, review logs for exposure, fix server-side policy checks, add regression tests and inform the responsible manager according to company procedure.”</p></article>
+ <button class="btn mark">Mark this section reviewed</button>
+</section>
+
+<section id="questions" class="panel p-6 space-y-4">
+ <div class="flex flex-wrap justify-between gap-3 items-end"><div><h2 class="text-2xl font-bold">6. 30 likely interview questions with answer guides</h2><p class="muted text-sm">Open each answer. Try answering aloud before revealing it.</p></div><input id="search" class="btn min-w-48" placeholder="Search questions…" oninput="filterQuestions()"></div>
+ <div class="flex flex-wrap gap-2 no-print" id="filters"><button class="btn primary" data-filter="all">All</button><button class="btn" data-filter="HR">HR</button><button class="btn" data-filter="Laravel">Laravel / PHP</button><button class="btn" data-filter="SQL">MySQL</button><button class="btn" data-filter="Operations">Operations</button></div>
+ <div id="questionList" class="space-y-3"></div>
+</section>
+
+<section id="mock" class="panel p-6 space-y-4">
+ <h2 class="text-2xl font-bold">7. Mini mock interview — practise these aloud</h2>
+ <p class="muted">Give each answer in 30–90 seconds. Use a real project example whenever possible.</p>
+ <ol class="list-decimal pl-5 space-y-3 leading-7">
+  <li>Tell me about yourself and your experience.</li><li>Walk me through one business application you developed. What was your role?</li><li>How do you design a database for customers, bookings and payments?</li><li>How would you prevent two users from booking the same unit?</li><li>How do you protect an API endpoint?</li><li>What would you do if an application suddenly became slow?</li><li>How do you handle a request from a non-technical department?</li><li>Tell us about a difficult bug and how you resolved it.</li><li>What do you do when you disagree with a requirement?</li><li>Why are you interested in this role?</li>
+ </ol>
+ <div class="rounded-xl p-4" style="background:var(--bg)"><b>Use STAR for experience questions</b><p class="mt-2 leading-7"><b>Situation:</b> what was happening? <b>Task:</b> what were you responsible for? <b>Action:</b> what did you personally do? <b>Result:</b> what improved? Use measurable results only if you can support them.</p></div>
+ <button class="btn mark">Mark this section reviewed</button>
+</section>
+
+<section id="last" class="panel p-6 space-y-4">
+ <h2 class="text-2xl font-bold">8. Final checklist for tomorrow</h2>
+ <div class="space-y-3" id="checklist">
+  <label class="flex gap-3"><input type="checkbox"> I can deliver my introduction without reading.</label>
+  <label class="flex gap-3"><input type="checkbox"> I can explain one Laravel project from requirement to deployment.</label>
+  <label class="flex gap-3"><input type="checkbox"> I can explain JOIN, GROUP BY, LEFT JOIN, indexes and transactions.</label>
+  <label class="flex gap-3"><input type="checkbox"> I can explain authentication vs authorization and API status codes.</label>
+  <label class="flex gap-3"><input type="checkbox"> I have prepared an honest answer about real-estate domain experience.</label>
+  <label class="flex gap-3"><input type="checkbox"> I have checked the interview location, route and travel time.</label>
+  <label class="flex gap-3"><input type="checkbox"> I have my updated CV, copies of certificates if relevant, notebook and pen.</label>
+  <label class="flex gap-3"><input type="checkbox"> I will arrive 15–20 minutes early and keep my phone silent.</label>
+ </div>
+ <h3 class="font-semibold mt-5">Good questions to ask them</h3>
+ <ul class="list-disc pl-5 leading-7"><li>What internal applications or systems does the software team currently maintain?</li><li>What are the most important software problems you want this person to solve in the first three months?</li><li>Will the role mainly involve maintaining existing applications, developing new modules, or both?</li><li>Which departments will I work with most often?</li><li>How is work reviewed, tested and deployed?</li></ul>
+ <h3 class="font-semibold">Closing statement</h3><p class="leading-7">“Thank you for explaining the role. The responsibilities match the kind of business software and application work I have experience with. I’d be interested in contributing to the existing systems, understanding your processes and helping improve them in a reliable way.”</p>
+ <div class="rounded-xl p-4 border line"><b>One final rule:</b> Be honest, structured and calm. If you do not know something, explain how you would investigate it. For this role, clear thinking and practical problem-solving matter as much as remembering definitions.</div>
+ <button class="btn mark">Mark this section reviewed</button>
+</section>
+<footer class="text-center text-xs muted py-4">Prepared as a focused study guide for the Sako Landmark Ltd. Software Developer interview. Verify all company-specific workflows with the interviewer.</footer>
+</main></div>
+<script>
+const questions=[
+["HR","Tell me about yourself.","Use the 60-second introduction above. Keep the focus on 4+ years of full-stack/business application work, Laravel/PHP, MySQL, APIs, ERP/inventory/e-commerce and problem-solving."],
+["HR","Why do you want to join Sako Landmark?","“I’m interested in working on software that supports real business operations. This role includes maintaining applications, understanding departmental requirements and automating processes. Those responsibilities align with my experience in business systems, and I’d like to apply that experience while learning your domain.” Avoid pretending to know internal company details you have not verified."],
+["HR","Why should we hire you?","“I can contribute to both development and support: understand requirements, work with databases, build and maintain APIs and interfaces, troubleshoot issues and communicate with users. I focus on reliable solutions that support the actual business workflow.”"],
+["HR","What is your strongest skill?","Choose a genuine strength, such as Laravel backend development and database-driven applications. Support it with one real example: what you built, your responsibility, a technical challenge and the result."],
+["HR","What is one area you are improving?","Choose a real, non-critical development area. Example: “I’m improving my SQL query optimization and execution-plan analysis. I practise using EXPLAIN and reviewing indexes on realistic queries.” Do not claim perfection."],
+["HR","Do you have real-estate software experience?","“My direct experience is mainly in ERP-style, inventory, e-commerce and business applications rather than a dedicated real-estate platform. However, the underlying concepts—customers, products/assets, transactions, payments, permissions and reports—are transferable. I would first learn your actual booking, approval and payment workflows.”"],
+["HR","How do you handle pressure or deadlines?","“I clarify priority and scope, break work into smaller deliverables, communicate risks early and test the critical path first. I avoid hiding delays or deploying untested changes just to appear fast.”"],
+["HR","What are your salary expectations?","“I’m open to discussing a fair package based on the responsibilities, expectations and overall benefits. May I know the budgeted range for this position?” If pressed, give a researched range you are genuinely willing to accept."],
+["Laravel","Explain Laravel's request lifecycle.","A request enters the application, passes through HTTP kernel/bootstrapping and middleware, matches a route, runs controller/action and application logic, may interact with Eloquent/database, then returns a response. Middleware can handle authentication, throttling and other cross-cutting checks."],
+["Laravel","What is dependency injection?","A class receives the dependencies it needs instead of creating them internally. Laravel's service container can resolve and inject dependencies. This improves testability and reduces tight coupling."],
+["Laravel","What is middleware?","Middleware filters HTTP requests before or after they reach the application. Examples: authentication, role/permission checks, throttling and request logging. Sensitive authorization must also be enforced at the resource/action level."],
+["Laravel","What is the difference between Eloquent and Query Builder?","Eloquent is Laravel's ORM and works with models and relationships. Query Builder provides a fluent way to build SQL queries without model behavior. Use the one that makes the query clear and efficient; inspect generated SQL for complex cases."],
+["Laravel","What is the N+1 problem?","It occurs when a query loads a collection and then triggers another relationship query for each item. Use eager loading such as Customer::with('bookings')->get(), select needed columns and paginate."],
+["Laravel","How do you validate incoming data?","Use Form Request classes or $request->validate() with rules such as required, email, exists, numeric and min. Validate on the server, return clear validation errors and never rely only on frontend validation."],
+["Laravel","How do you secure a Laravel application?","Use authentication and authorization, server-side validation, CSRF protection for web forms, hashed passwords, secure secrets, HTTPS, rate limiting, safe file uploads, least-privilege DB access, updated dependencies and production-safe error handling."],
+["Laravel","What are queues used for?","Queues defer slow tasks such as emails, report generation, imports and notifications. A worker processes jobs in the background. Monitor failed jobs, retry safely and make jobs idempotent when duplicate execution is possible."],
+["Laravel","What is a database transaction?","A transaction groups database operations so they commit together or roll back together. For example, recording a payment and updating a booking balance should not leave partial financial data if one operation fails."],
+["SQL","What is the difference between INNER JOIN and LEFT JOIN?","INNER JOIN returns matching rows from both tables. LEFT JOIN returns every row from the left table and matching rows from the right; unmatched right-side values are NULL."],
+["SQL","What is an index?","An index is a data structure that helps the database locate rows faster. It is useful for frequent filters, joins and ordering, but uses storage and adds write overhead. Choose indexes based on query patterns and EXPLAIN."],
+["SQL","What is normalization?","Normalization structures relational data to reduce duplication and update anomalies. For example, store customer details once in customers and refer to the customer_id from bookings, rather than repeating the customer's address in every booking row without a reason."],
+["SQL","What does ACID mean?","Atomicity: all or nothing. Consistency: constraints remain valid. Isolation: concurrent transactions do not interfere incorrectly. Durability: committed data survives failures."],
+["SQL","How do you investigate a slow query?","Reproduce with representative data, inspect the SQL and EXPLAIN plan, check indexes and join conditions, avoid selecting unnecessary columns, reduce N+1 queries, paginate large results and measure again. Check server/database load too."],
+["Operations","A user reports that the application is down. What do you do?","Confirm scope and impact, check availability and recent changes, inspect application/web-server/database logs, identify the failing layer, communicate status, restore service safely, verify and document root cause. Avoid unreviewed production edits."],
+["Operations","How would you automate a manual business process?","Observe the current workflow, identify repeated steps and exceptions, map roles and approvals, define inputs/outputs and acceptance criteria, then build a small module with validation, permissions, audit trail and reports. Pilot with users and improve from feedback."],
+["Operations","How do you protect sensitive departmental data?","Use least privilege, role/permission checks on the server, scoped queries, audit logs, secure transport, backups and careful exports. Test access using accounts from different roles."],
+["Operations","How do you prevent duplicate payments?","Use a unique provider transaction reference or idempotency key, verify provider callbacks, process state changes in a transaction and make callback handling safe for repeated delivery. Reconcile before altering financial records."],
+["Operations","How do you handle a request that is unclear?","Ask who uses it, what outcome they need, current steps, exceptions, approval rules, data fields and how success is measured. Confirm the requirement in writing before implementation."],
+["Operations","How do you test before release?","Test normal, boundary and failure cases; validate permissions and data integrity; run relevant automated tests; verify migrations and backups; test in staging where possible; deploy in a controlled way and monitor after release."],
+["Operations","What documentation would you maintain?","Requirement/acceptance notes, setup and deployment instructions, API endpoints and payloads, database changes, user guides, known issues, backup/restore procedures and release notes."],
+["Operations","What would you focus on in your first month?","Learn the current architecture, deployments, database, users and critical workflows; meet department representatives; review open issues and security/backup practices; then agree with the manager on a prioritized, low-risk improvement plan."]
+];
+const list=document.getElementById('questionList');let active='all';
+function render(){const term=(document.getElementById('search').value||'').toLowerCase();list.innerHTML='';questions.forEach((q,i)=>{if(active!=='all'&&q[0]!==active)return;if(!(q[1]+' '+q[2]).toLowerCase().includes(term))return;const el=document.createElement('article');el.className='qcard panel p-4';el.innerHTML=`<div class="flex flex-wrap justify-between gap-2 items-start"><div class="flex-1"><span class="tag">${q[0]}</span><h3 class="font-semibold mt-2">${i+1}. ${q[1]}</h3></div><button class="btn no-print">Show answer</button></div><div class="answer mt-3 leading-7 muted">${q[2]}</div>`;const b=el.querySelector('button'),a=el.querySelector('.answer');b.onclick=()=>{a.classList.toggle('open');b.textContent=a.classList.contains('open')?'Hide answer':'Show answer'};list.appendChild(el)})}
+function filterQuestions(){render()}
+document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{active=b.dataset.filter;document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('primary',x===b));render()});
+render();
+let reviewed=0;document.querySelectorAll('.mark').forEach(b=>b.onclick=()=>{if(!b.dataset.done){b.dataset.done='1';b.textContent='Reviewed';b.classList.add('primary');reviewed++;document.getElementById('progress').style.width=(reviewed/8*100)+'%';document.getElementById('progressText').textContent=reviewed+' of 8 sections reviewed'}});
+</script>
+</body></html>
